@@ -1,0 +1,6 @@
+{
+  "name": "Rapor Diniyah Digital",
+  "description": "Aplikasi manajemen nilai, cetak rapor, dan kenaikan kelas otomatis santri Madrasah Diniyah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
